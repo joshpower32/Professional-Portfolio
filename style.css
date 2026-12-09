@@ -34,3 +34,40 @@ button { background: var(--accent); border: none; padding: 10px 20px; border-rad
 .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 1000; overflow-y: auto; }
 .modal-content { background: var(--card-bg); margin: 5% auto; padding: 30px; width: 80%; border-radius: 12px; }
 .close-btn { float: right; cursor: pointer; font-size: 2rem; color: var(--accent); }
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 64px; }
+.hero-sub { margin-top: 0.4rem !important; font-size: 0.95rem; }
+.hero-sub a { color: var(--accent); text-decoration: none; }
+.hero-actions { margin-top: 1.6rem; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn { display: inline-block; background: var(--accent); color: #04222e; font-weight: bold; padding: 10px 20px; border-radius: 5px; text-decoration: none; text-shadow: none; border: 2px solid var(--accent); }
+.btn:hover { filter: brightness(1.08); }
+.btn--ghost { background: transparent; color: var(--accent); }
+.site-nav { position: sticky; top: 0; z-index: 900; display: flex; gap: 6px 18px; justify-content: center; flex-wrap: wrap; padding: 12px 16px; background: rgba(11, 17, 32, 0.95); border-bottom: 1px solid #334155; }
+.site-nav a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; }
+.site-nav a:hover { color: var(--accent); }
+.ps-list { padding-left: 1.2rem; }
+.card--featured:hover { transform: none; }
+.resume-links { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.resume-contact { color: #94a3b8; font-size: 0.9rem; }
+.resume-contact a { color: var(--accent); }
+.resume-card:hover { transform: none; }
+.resume-card h3 { color: var(--accent); border-bottom: 1px solid #334155; padding-bottom: 6px; margin: 1.6rem 0 0.8rem; }
+.resume-card h3:first-child { margin-top: 0; }
+.job { margin-bottom: 1.1rem; }
+.job-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.job-head span { color: #94a3b8; font-size: 0.9rem; }
+.job-org { color: #94a3b8; font-style: italic; font-size: 0.92rem; }
+.job ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+.skills { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; }
+.skills dt { font-weight: bold; }
+.skills dd { margin: 0; }
+@media (max-width: 600px) {
+    .hero { padding: 70px 16px; }
+    .hero h1 { font-size: 2rem; }
+    .skills { grid-template-columns: 1fr; gap: 0; }
+    .skills dd { margin-bottom: 0.7rem; }
+    .modal-content { width: 90%; padding: 20px; }
+}
+
+.container a:not(.btn) { color: var(--accent); }
+.modal-content a { color: var(--accent); }

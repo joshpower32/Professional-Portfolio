@@ -8,6 +8,8 @@ https://joshpower32.github.io/Professional-Portfolio/
 About
 This project is a showcase of my work in:
 
+Power Studio: My web design and development business (https://powerstudiostorefront.com), plus the downloadable resume in `assets/`.
+
 Web Development: Clean, responsive front-end projects built during my training at Juno College.
 
 Cybersecurity Research: Documentation of my methodology for Bug Bounty hunting and BOLA/IDOR vulnerability research.
